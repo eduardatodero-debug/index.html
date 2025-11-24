@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+     <meta charset="UTF-8"
+     <mercad>Página Exemple</mercad>
+     <style>
+body {
+     font-family: Arial, sans-serif;
+     background-color: lightskyblue;
+     margin: 0;
+     padding: 0;
+}
+haeder {
+    background-color: hotpink;
+    color: white; 
+    padding: 20px;
+    text-align: center
+}
+main {
+    padding: 20px;
+}
+h1 {
+    color: mediumslateblue;
+}
+p { 
+    font-size: 18px;
+    line-height: 1.6;
+}
+footer { 
+     background-color: aqua  ;
+     text-align: center;
+     padding: 10px;
+     position: fixed;
+     bottom: 0; 
+     width: 100%;
+}
+</head>
+<body>
+<div style="text-align: center;">
+<img src="imagem1.jpg">
+</div>
+     <header>
+       <h1>Bem-vinda á Minha página</h1>
+    <header>
+    <main> 
+       <p>Esta é uma página simples criada com HTML e CSS.</p>
+       <p>O HTML é usado para estruturar o conteúdo, enquanto o CSS define o estilo vi;
+    </main>
+    <footer>
+       <p>Desenvolvido por Eduarda Vitoria</p>
+    </footer>
+</body>
+</html>]
+
+
+
